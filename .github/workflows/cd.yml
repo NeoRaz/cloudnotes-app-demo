@@ -66,11 +66,11 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
-      # 4. Trigger Deployment in cloudnotes-infra Repository
+      # 4. Trigger Deployment in cloudnotes-infra-demo Repository
       - name: 🚀 Trigger Infra Deployment
         uses: peter-evans/repository-dispatch@v3
         with:
           token: ${{ secrets.INFRA_DEPLOY_PAT }}
-          repository: ${{ github.repository_owner }}/cloudnotes-infra
+          repository: ${{ github.repository_owner }}/cloudnotes-infra-demo
           event-type: app-deploy-example
           client-payload: '{"image_tag": "${{ github.sha }}", "actor": "${{ github.actor }}"}'

@@ -9,7 +9,7 @@ For provisioning infrastructure, Kubernetes configurations, and local developmen
 ## Repository Structure
 
 ```text
-cloudnotes-app/
+cloudnotes-app-demo/
 ├── client/          # Vite + React (TypeScript) frontend application
 ├── server/          # Laravel (PHP) secure backend REST API
 ├── ai/              # Python RAG / document-embedding processor service
@@ -55,6 +55,6 @@ This repository is linked as a Git Submodule inside **[cloudnotes-infra-demo](ht
 To build and deploy the complete stack locally using Minikube:
 1. Clone the infrastructure repository.
 2. Initialize submodules.
-3. Run the setup scripts in `cloudnotes-infra/deployment/scripts`.
+3. Run the setup scripts in `cloudnotes-infra-demo/deployment/scripts`.
 
 See the **[cloudnotes-infra-demo README](https://github.com/NeoRaz/cloudnotes-infra-demo/blob/main/README.md)** for details.
