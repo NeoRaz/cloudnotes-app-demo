@@ -2,7 +2,7 @@
 
 This repository contains the application source code for **CloudNotes**—a secure cloud-native note-taking application equipped with security protocols, user profile management, custom theme controls (Stratosphere/Nocturne), and RAG-based AI assistant capabilities.
 
-For provisioning infrastructure, Kubernetes configurations, and local development deployment scripts, see the DevSecOps repository: **[cloudnotes-infra](https://github.com/NeoRaz/cloudnotes-infra)**.
+For provisioning infrastructure, Kubernetes configurations, and local development deployment scripts, see the DevSecOps repository: **[cloudnotes-infra-demo](https://github.com/NeoRaz/cloudnotes-infra-demo)**.
 
 ---
 
@@ -24,7 +24,7 @@ cloudnotes-app/
 * **Node.js** v20+ (for client)
 * **Composer** & **PHP 8.2** (for server)
 * **Python 3.10+** (for RAG/AI service)
-* **Docker** & **Minikube** (for deploying the stack local cluster via `cloudnotes-infra`)
+* **Docker** & **Minikube** (for deploying the stack local cluster via `cloudnotes-infra-demo`)
 
 ---
 
@@ -51,10 +51,10 @@ Python-based microservice managing vector embeddings and document indexing.
 
 ## Deployment & Setup
 
-This repository is linked as a Git Submodule inside **[cloudnotes-infra](https://github.com/NeoRaz/cloudnotes-infra)**.
+This repository is linked as a Git Submodule inside **[cloudnotes-infra-demo](https://github.com/NeoRaz/cloudnotes-infra-demo)**.
 To build and deploy the complete stack locally using Minikube:
 1. Clone the infrastructure repository.
 2. Initialize submodules.
 3. Run the setup scripts in `cloudnotes-infra/deployment/scripts`.
 
-See the **[cloudnotes-infra README](https://github.com/NeoRaz/cloudnotes-infra/blob/main/README.md)** for details.
+See the **[cloudnotes-infra-demo README](https://github.com/NeoRaz/cloudnotes-infra-demo/blob/main/README.md)** for details.
